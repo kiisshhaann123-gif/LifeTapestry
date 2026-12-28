@@ -1,8 +1,8 @@
 // The book: turns the sections of index.html into pages. Change the address here, and it changes everywhere.
 const EMAIL = "hello.lifetapestry@gmail.com";
-// Paste the Formspree link between the quotes, such as "https://formspree.io/f/abcdwxyz".
-// While it is empty, the forms open the visitor's own email app instead.
-const FORM = "";
+// The Formspree form that delivers every message to the address above.
+// If this is ever left empty, the forms open the visitor's own email app instead.
+const FORM = "https://formspree.io/f/xkjbywpj";
 
 const root = document.documentElement, $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
 const book = $("#book"), pages = $$(".page"), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -115,7 +115,7 @@ $$("form").forEach((f) => {
   f.onsubmit = async (e) => {
     e.preventDefault(); const said = $(".said", f), btn = $(".btn", f), d = Object.fromEntries([...new FormData(f)].filter(([, v]) => v.trim())), subject = f.dataset.kind + (d.about ? ": " + d.about : "");
     if (!FORM) {
-      const body = f.closest("#slip") ? `Please tell me when LifeTapestry is ready. My email: ${d.email}` : [d.text, "", d.name && "From: " + d.name, d.email && "Email: " + d.email, d.device && "Device: " + d.device].filter((x) => x !== undefined).join("\n");
+      const body = f.closest("#slip") ? `Please tell me when LifeTapestry is ready. My email: ${d.email}` : [d.message, "", d.name && "From: " + d.name, d.email && "Email: " + d.email, d.device && "Device: " + d.device].filter((x) => x !== undefined).join("\n");
       said.textContent = `Your email app should open with this ready. Press send there. If it doesn’t open, write to ${EMAIL}.`;
       location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`; return;
     }
