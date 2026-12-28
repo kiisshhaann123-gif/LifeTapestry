@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LifeTapestry memory book</title>
+<meta name="claude:search" content="The official website of LifeTapestry, a memory book app, made as a book you open and page through. It has the film, what the app can do, a cover maker to play with, questions, contact, feedback and the privacy page. Berry cloth cover, cream paper, gold thread.">
+<meta name="description" content="LifeTapestry is a memory book for your phone. Photos, stories, letters to your future self and pages your friends write, kept on your own device.">
+<meta name="theme-color" content="#3a1f1a">
+<link rel="icon" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="book" aria-label="The LifeTapestry book">
+
+<section class="page cover" id="cover" data-name="Cover">
+  <div class="cloth">
+    <img class="badge" src="assets/logo.webp" alt="The LifeTapestry logo: a journey woven into the letters L and T">
+    <h1>LifeTapestry</h1>
+    <p class="hand">A life, woven together.</p>
+    <button class="ribbon" data-go="next">Open the book</button>
+  </div>
+</section>
+
+<section class="page endpaper" id="bookplate" data-name="Inside the cover">
+  <div class="plate">
+    <p>This book belongs to</p>
+    <p class="hand big">everyone who ever said “I wish I had written that down.”</p>
+  </div>
+</section>
+
+<section class="page" id="welcome" data-name="Welcome">
+  <h2>Your life is worth a book</h2>
+  <p>The big days get photos. The small ones get forgotten: what Grandma said about the kite, who made the tea, how quiet it was at the top.</p>
+  <p>LifeTapestry is a memory book for your phone. You add the photos and the words. It turns them into pages you can really turn.</p>
+  <figure class="photo r1"><img src="assets/shot-ribbon.webp" alt="A closed book in the app, tied with a pink ribbon. The cover says: This book belongs to Maya."></figure>
+  <p class="note">Coming soon for iPhone, iPad and Android.</p>
+  <button class="btn" data-slip>Tell me when it’s ready</button>
+</section>
+
+<section class="page" id="film" data-name="The film">
+  <h2>Watch Maya’s book come to life</h2>
+  <figure class="photo film"><video src="assets/film.mp4" poster="assets/film.webp" controls playsinline preload="none"></video></figure>
+  <p class="hand center">36 seconds. Turn your sound on.</p>
+</section>
+
+<section class="page" id="contents" data-name="Contents">
+  <h2>Contents</h2>
+  <nav id="toc" aria-label="Contents"></nav>
+</section>
+
+<section class="page" id="cover-maker" data-name="Dress your book">
+  <h2>Dress your book</h2>
+  <p>Every book starts with its cover. Try one now.</p>
+  <div class="maker">
+    <div class="mini" id="mini"><i></i><b id="mL">M</b><small>This book belongs to</small><span class="hand" id="mN">Maya</span></div>
+    <div class="set">
+      <label for="who">Whose book is it?</label><input id="who" maxlength="14" value="Maya" autocomplete="off">
+      <p id="cl">Cloth</p><div class="swatches" id="sw" role="group" aria-labelledby="cl"></div>
+    </div>
+  </div>
+  <p class="note">In the app you also choose a pattern, your chapters, and the mood of the whole book.</p>
+</section>
+
+<section class="page" id="memories" data-name="Keep the small things">
+  <h2>Keep the small things</h2>
+  <p>A photo, a title, a date and a few words. Add a sticker for how it felt. That’s a memory.</p>
+  <figure class="photo r2"><img src="assets/shot-places.webp" alt="The Places I’ve Explored chapter with two memories: One tent, four people, and The top of the world."></figure>
+  <p>Chapters are yours to pick: family, friends, school days, pets, food, festivals, songs. Rename them or make your own.</p>
+</section>
+
+<section class="page" id="moods" data-name="A mood for every season">
+  <h2>A mood for every season</h2>
+  <p>Six moods change the light, the papers and the colours. Your words and photos stay exactly as you left them.</p>
+  <figure class="photo r1"><img src="assets/shot-moods.webp" alt="The mood screen, with six scenes: Loved, Calm, Low, Happy, Fresh and Quiet."></figure>
+</section>
+
+<section class="page patterned" id="friends" data-name="Let friends write in it">
+  <div class="card">
+    <h2>Let friends write in it</h2>
+    <p>Remember the diary you passed around at school? The Autobook is that, without anyone losing it on the bus.</p>
+    <ol class="steps">
+      <li>Pick your questions and send a friend a link.</li>
+      <li>They write and add photos. They don’t need the app.</li>
+      <li>Their page comes back to you in an envelope.</li>
+    </ol>
+    <p class="hand center">“If I were a flower, which one would I be?”</p>
+  </div>
+</section>
+
+<section class="page" id="letters" data-name="Letters to future you">
+  <h2>Letters to future you</h2>
+  <p>Write to the you of next year, or five years from now. Choose the day, seal it, and it stays closed until then. Even you can’t peek.</p>
+  <figure class="photo r2"><img src="assets/shot-letters.webp" alt="Three sealed envelopes in the app, each with the date it opens."></figure>
+</section>
+
+<section class="page night" id="loose-threads" data-name="Loose Threads">
+  <svg class="lock" viewBox="0 0 120 130" aria-hidden="true"><path d="M34 60V40a26 26 0 0 1 52 0v20" fill="none" stroke="#f0b437" stroke-width="9" stroke-linecap="round"/><rect x="18" y="56" width="84" height="64" rx="14" fill="#c2356a"/><rect x="25" y="63" width="70" height="50" rx="9" fill="none" stroke="#fff3de" stroke-width="2.4" stroke-dasharray="7 5"/><circle cx="60" cy="84" r="7" fill="#fff3de"/><path d="M60 88v12" stroke="#fff3de" stroke-width="6" stroke-linecap="round"/></svg>
+  <h2>Loose Threads</h2>
+  <p class="hand">For the words that are hard to say out loud.</p>
+  <p>Some things aren’t ready to share. This corner of the book opens only with a password you choose. What you write is locked on your device, and nobody else can read it. Not even us.</p>
+  <p class="note">If you forget that password, those words are gone for good. That’s the price of a real lock.</p>
+</section>
+
+<section class="page" id="calendar" data-name="The days that matter">
+  <h2>The days that matter</h2>
+  <p>Birthdays, anniversaries and festivals sit in one calendar, with Nepali dates beside the English ones.</p>
+  <figure class="photo r1"><img src="assets/shot-calendar.webp" alt="December 2026 in the app’s calendar, with Nepali dates and festivals such as Yomari Punhi and Tamu Lhosar."></figure>
+</section>
+
+<section class="page" id="safe" data-name="Where your memories live">
+  <h2>Where your memories live</h2>
+  <p class="hand big">On your device. That’s it.</p>
+  <ul class="ticks">
+    <li><b>No account.</b> You open the app and start writing.</li>
+    <li><b>Nothing sent to us.</b> We can’t read your book, because we never have it.</li>
+    <li><b>Copies you control.</b> Save your whole book as one file and keep it in Google Drive, iCloud or on a computer. You can lock it with a password.</li>
+    <li><b>A nudge, if you want one.</b> The app reminds you daily or weekly to save a copy.</li>
+  </ul>
+  <p class="note">If a phone is lost and there’s no saved copy, we can’t bring the book back. So please save copies.</p>
+</section>
+
+<section class="page" id="how" data-name="How to begin">
+  <h2>How to begin</h2>
+  <ol class="steps tall">
+    <li><b>Choose a language.</b> English or Nepali.</li>
+    <li><b>Put a name on the cover.</b> Yours, or someone you love.</li>
+    <li><b>Pick a cloth, chapters and a mood.</b> All of it can change later.</li>
+    <li><b>Add your first memory.</b> Today’s tea counts.</li>
+  </ol>
+  <figure class="photo r1 small"><img src="assets/shot-childhood.webp" alt="A chapter called Where I Began, with one memory: The house with the red door."></figure>
+  <p class="hand center">A full video guide is on its way to this page.</p>
+</section>
+
+<section class="page" id="questions" data-name="Questions">
+  <h2>Questions people ask</h2>
+  <details open><summary>When can I get it?</summary><p>We’re testing it now. <button class="inline" data-slip>Leave your email</button> and we’ll tell you when it’s ready.</p></details>
+  <details><summary>Do I need an account?</summary><p>No. There’s nothing to sign up for.</p></details>
+  <details><summary>Does my friend need the app?</summary><p>No. The Autobook link opens as a web page.</p></details>
+  <details><summary>What if I change my phone?</summary><p>Save a copy of your book, then open that copy on the new phone.</p></details>
+  <details><summary>I forgot my Loose Threads password.</summary><p>Nobody can open it, including us. You can erase that corner and start again.</p></details>
+  <details><summary>Can I use it in Nepali?</summary><p>Yes, the whole app speaks English and Nepali.</p></details>
+  <p class="hand big more">Didn’t find yours?</p><button class="btn" data-go="contact">Ask us</button>
+</section>
+
+<section class="page" id="contact" data-name="Write to us">
+  <h2>Write to us</h2>
+  <p>A question, a hello, or something on your mind. A real person reads it.</p>
+  <form data-kind="A letter for LifeTapestry">
+    <label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required maxlength="80">
+    <label for="c-mail">Your email, so we can write back</label><input id="c-mail" name="email" type="email" autocomplete="email" required maxlength="120">
+    <label for="c-text">Your letter</label><textarea id="c-text" name="text" class="lined" rows="4" required maxlength="1500"></textarea>
+    <button class="btn">Seal and send</button>
+    <p class="said" role="status"></p>
+  </form>
+  <p class="note">Or write to <a class="mail" href="#contact"></a></p>
+</section>
+
+<section class="page" id="feedback" data-name="The guest book">
+  <h2>Sign the guest book</h2>
+  <p>Tried the app? Tell us the truth. We can take it.</p>
+  <form data-kind="Feedback">
+    <fieldset><legend>What is it about?</legend><div class="picks">
+      <label><input type="radio" name="about" value="Something I love" checked><span>I love this</span></label>
+      <label><input type="radio" name="about" value="Something broke"><span>Something broke</span></label>
+      <label><input type="radio" name="about" value="An idea"><span>I have an idea</span></label></div></fieldset>
+    <label for="f-text">Your words</label><textarea id="f-text" name="text" class="lined" rows="4" required maxlength="1500"></textarea>
+    <label for="f-mail">Your email <small>if you’d like a reply</small></label><input id="f-mail" name="email" type="email" autocomplete="email" maxlength="120">
+    <label for="f-dev">Your phone or tablet <small>optional</small></label><input id="f-dev" name="device" maxlength="80" placeholder="Such as iPhone 15 or Galaxy A54">
+    <button class="btn">Leave my page</button>
+    <p class="said" role="status"></p>
+  </form>
+</section>
+
+<section class="page" id="privacy" data-name="Privacy">
+  <h2>Privacy, in plain words</h2>
+  <p class="note">Draft. We’ll finish and date it before the app launches.</p>
+  <h3>Your book</h3><p>Everything you put in the app stays on your device. We don’t collect it, see it or sell it. The app has no account and no ads.</p>
+  <h3>Copies</h3><p>A saved copy is a file you make. It goes only where you put it.</p>
+  <h3>Friends’ pages</h3><p>Your questions travel inside the link you send. Your friend sends a file back to you directly, not through us.</p>
+  <h3>When you write to us</h3><p data-when="mail">This website’s forms open your own email app. We get your address and your message, and use them only to reply.</p><p data-when="form">Formspree, a form service, passes your message and address to our inbox and keeps a copy for a while. We use them only to reply.</p>
+  <h3>“Tell me when it’s ready”</h3><p>We use that address to announce the app, and for nothing else.</p>
+  <h3>Ask us anything</h3><p>Write to <a class="mail" href="#contact"></a> and we’ll answer, or delete your messages.</p>
+</section>
+
+<section class="page" id="your-page" data-name="Your first memory">
+  <h2>Your first memory</h2>
+  <label for="y-text">What made you smile today?</label>
+  <textarea id="y-text" class="lined" rows="9" maxlength="600" placeholder="Someone saved me the last momo."></textarea>
+  <p class="note">This page is just for trying. What you write isn’t sent or saved.</p>
+</section>
+
+<section class="page" id="last-page" data-name="The last page">
+  <div class="mid">
+    <img src="assets/logo.webp" alt="" class="seal">
+    <p class="hand big">This page is the end. Yours is still blank.</p>
+    <button class="btn" data-slip>Tell me when it’s ready</button>
+    <button class="btn plain" data-go="cover">Close the book</button>
+  </div>
+  <p class="note center">LifeTapestry, made in Nepal.</p>
+</section>
+
+<section class="page endpaper" id="back-paper" data-name="Inside the back cover"><div class="plate"><p class="hand big">If found, please return to someone who loves stories.</p></div></section>
+
+<section class="page cover back" id="back-cover" data-name="Back cover">
+  <div class="cloth"><p class="hand big">Every life is a thread.</p><button class="ribbon" data-go="cover">Read it again</button></div>
+</section>
+
+</main>
+
+<nav id="tabs" aria-label="Bookmarks"></nav>
+<footer id="bar">
+  <button id="prev" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div id="line"><i id="sewn"></i><img src="assets/tool.svg" alt="" id="tool"><span id="where" role="status"></span></div>
+  <button id="next" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</footer>
+<dialog id="slip" aria-labelledby="s-title">
+  <button class="shut-slip" aria-label="Put the slip back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form data-kind="Launch list">
+    <h2 id="s-title">Save me a copy</h2>
+    <p>Leave your email. We’ll write once, on the day LifeTapestry is ready.</p>
+    <label for="s-mail">Your email</label><input id="s-mail" name="email" type="email" autocomplete="email" required maxlength="120">
+    <button class="btn">Tell me when it’s ready</button>
+    <p class="said" role="status"></p>
+  </form>
+  <p class="stamp" aria-hidden="true">We’ll write<br>to you</p>
+</dialog>
+<script src="book.js"></script>
+</body></html>
