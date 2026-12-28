@@ -227,7 +227,7 @@ dialog{margin:auto;width:min(88vw,400px);border:0;border-radius:18px;padding:24p
 .logo{display:block;margin:0 auto;padding:10px;border-radius:26%;background:linear-gradient(#3a2f6b,#251c4a)}.about{display:grid;justify-items:center;gap:4px;margin-top:44px;text-align:center}.about b{font-size:22px;margin-top:10px}
 
 /* ---------- the Autobook and the page friends write on ---------- */
-.paper-bg.wide{max-width:none}@media (min-width:700px){.paper-bg.wide{background-size:600px auto;background-position:center top;background-repeat:repeat}}
+.paper-bg.wide{max-width:none}
 .invite form>div .tg{margin-bottom:2px}.handful ol{list-style:none;padding:0;margin:8px 0 14px}.handful li{display:grid;grid-template-columns:1fr 44px 44px;align-items:center;border-bottom:2px solid var(--line2);padding:7px 0;font-size:19px;font-weight:600;line-height:1.35;text-shadow:0 1px 0 var(--edge),0 0 9px var(--veil)}.handful .ib{border:0;background:none;color:var(--fg)}.acts{display:flex;flex-wrap:wrap;gap:9px}
 .post-in{display:grid;gap:18px;margin-bottom:34px}.clean .env b,.clean .env small{text-shadow:none;color:var(--c4F0E2C,#4F0E2C)}.clean .env.ready{color:var(--c4F0E2C,#4F0E2C);box-shadow:0 12px 26px -12px var(--c2b0618b3,#2b0618b3)}
 .links{margin-top:40px}.links h2{font-size:22px;margin:0 0 6px}.links>div{display:grid;grid-template-columns:1fr auto auto;align-items:center;border-top:2px solid var(--line2);padding:8px 0}.links .link{margin:0;padding:8px}.links b{display:block;font-size:19px}.links small{display:block}
