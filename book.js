@@ -13,7 +13,7 @@ let one = null, leaves = [], n = 0, busy = false;      // n = how many leaves li
 const HARD = new Set(["cover", "bookplate", "back-paper", "back-cover"]), BARE = new Set(["cover", "back-cover", "bookplate", "back-paper"]);
 pages.forEach((p, i) => { p.no = i - 1; });
 const at = (id) => pages.findIndex((p) => p.id === id);
-$("#toc").innerHTML = ["film", "cover-maker", "guides", "memories", "moments", "left-page", "moods", "friends", "letters", "loose-threads", "calendar", "album", "safe", "how", "questions", "contact", "feedback", "privacy", "your-page"].map((id) => `<button data-go="${id}" data-n="${pages[at(id)].no}"><span>${pages[at(id)].dataset.name}</span><i></i></button>`).join("");
+$("#toc").innerHTML = ["welcome", "film", "cover-maker", "guides", "memories", "moments", "left-page", "moods", "friends", "letters", "loose-threads", "calendar", "album", "safe", "how", "questions", "contact", "feedback", "privacy", "your-page"].map((id) => `<button data-go="${id}" data-n="${pages[at(id)].no}"><span>${pages[at(id)].dataset.name}</span><i></i></button>`).join("");
 $("#tabs").innerHTML = [["contents", "Contents", "#c9832b"], ["cover-maker", "Look inside", "#c2356a"], ["safe", "Your privacy", "#2f6b55"], ["questions", "Questions", "#2c5f8a"], ["contact", "Write to us", "#5f4490"], ["feedback", "Feedback", "#8a2f52"]].map(([id, t, c], i) => `<button data-go="${id}" style="--c:${c};--y:${34 + i * 56}px" aria-label="${t}">${t}</button>`).join("");
 
 // ---- build the leaves: two pages back to back on a wide screen, one page a leaf on a phone
@@ -60,6 +60,7 @@ function tell(seen = showing()) {
   root.classList.toggle("shut", n === 0 || n === last()); $("#prev").disabled = n === 0; $("#next").disabled = n === last();
   $("#where").textContent = seen.map((x) => x.dataset.name).join("  ·  ");
   const cur = Math.max(...seen.map((x) => pages.indexOf(x))); let on = null; $$("#tabs button").forEach((b) => { if (at(b.dataset.go) <= cur) on = b; }); $$("#tabs button").forEach((b) => b.setAttribute("aria-current", b === on));
+  dispatchEvent(new Event("leaf"));   // guide.js listens
 }
 
 // ---- turning. Every turn is one smooth animation, so a finger can also hold it halfway.

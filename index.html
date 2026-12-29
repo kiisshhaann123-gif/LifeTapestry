@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LifeTapestry memory book</title>
-<meta name="claude:search" content="The official website of LifeTapestry, a memory book app, made as a book you open and page through. It has the film, what the app can do, the four guides, printed albums, a cover maker to play with, questions, contact, feedback and the privacy page. Berry cloth cover, cream paper, gold thread.">
+<meta name="claude:search" content="The official website of LifeTapestry, a memory book app, made as a book you open and page through. It has two films, four little characters who show you around, what the app can do, printed albums, a cover maker to play with, questions, contact, feedback and the privacy page. Berry cloth cover, cream paper, gold thread.">
 <meta name="description" content="LifeTapestry is a memory book for your phone. Photos, stories, letters to your future self and pages your friends write, kept on your own device and ready to print as an album.">
 <meta name="theme-color" content="#3a1f1a">
 <link rel="icon" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/icon.png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main id="book" aria-label="The LifeTapestry book">
@@ -29,11 +29,12 @@
   </div>
 </section>
 
-<section class="page" id="welcome" data-name="Welcome">
+<section class="page" id="welcome" data-name="How it works">
   <h2>Your life is worth a book</h2>
   <p>The big days get photos. The small ones get forgotten: what Grandma said about the kite, who made the tea, how quiet it was at the top.</p>
   <p>LifeTapestry is a memory book for your phone. You add the photos and the words. It turns them into pages you can really turn.</p>
-  <figure class="photo r1"><img src="assets/shot-ribbon.webp" alt="A closed book in the app, tied with a pink ribbon. The cover says: This book belongs to Maya."></figure>
+  <figure class="photo wide story"><video src="assets/story.mp4" poster="assets/story.webp" controls playsinline preload="none" aria-label="How LifeTapestry works, a film with a voice and captions"></video></figure>
+  <p class="hand center">See how it works, in a minute and a half.</p>
   <p class="note">Coming soon for iPhone, iPad and Android.</p>
   <button class="btn" data-slip>Tell me when it’s ready</button>
 </section>
@@ -64,8 +65,8 @@
 
 <section class="page" id="guides" data-name="Meet your guide">
   <h2>Meet your guide</h2>
-  <p>Four little helpers live in the app. Pick one, and it shows you around the first time you open your book. After that it sits quietly by the next arrow until you need it.</p>
-  <ul class="pals"><li><img src="assets/guide-chithi.webp" alt=""><b>Chithi</b><span>Brings the letters</span></li><li><img src="assets/guide-tara.webp" alt=""><b>Tara</b><span>Loves to explore</span></li><li><img src="assets/guide-saya.webp" alt=""><b>Saya</b><span>Always cheering</span></li><li><img src="assets/guide-dalle.webp" alt=""><b>Dalle</b><span>Never loses the thread</span></li></ul>
+  <p>You’ve met them already, down by the arrow. In the app you pick one, and it shows you around the first time you open your book. After that it sits quietly by the next arrow until you need it.</p>
+  <ul class="pals"><li><button data-go="friends"><img src="assets/guide-chithi.webp" alt=""><b>Chithi</b><span>Brings the letters</span></button></li><li><button data-go="memories"><img src="assets/guide-tara.webp" alt=""><b>Tara</b><span>Loves to explore</span></button></li><li><button data-go="how"><img src="assets/guide-saya.webp" alt=""><b>Saya</b><span>Always cheering</span></button></li><li><button data-go="loose-threads"><img src="assets/guide-dalle.webp" alt=""><b>Dalle</b><span>Never loses the thread</span></button></li></ul>
   <p class="hand center">Give yours any name you like.</p>
   <p class="note">Prefer a quiet book? You can hide your guide any time.</p>
 </section>
@@ -160,7 +161,7 @@
     <li><b>Add your first memory.</b> Today’s tea counts.</li>
   </ol>
   <figure class="photo r1 small"><img src="assets/shot-childhood.webp" alt="A chapter called Where I Began, with one memory: The house with the red door."></figure>
-  <p class="hand center">A full video guide is on its way to this page.</p>
+  <p class="hand center">Would you rather watch? <button class="inline" data-go="welcome">Play the film</button></p>
 </section>
 
 <section class="page" id="questions" data-name="Questions">
@@ -258,5 +259,6 @@
   </form>
   <p class="stamp" aria-hidden="true">We’ll write<br>to you</p>
 </dialog>
-<script src="book.js?v=2"></script>
+<script src="book.js?v=3"></script>
+<script src="guide.js?v=3"></script>
 </body></html>
